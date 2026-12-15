@@ -1,0 +1,29 @@
+{
+  "state": "passed",
+  "fresh_repeat_outputs": [
+    {
+      "file": "transitions.jsonl.gz",
+      "byte_equal": true,
+      "sha256": "3f01a907789ca0e677d7f6d27a6f55156872303bca80b9403d5013af8c5d04c1"
+    },
+    {
+      "file": "summary.json",
+      "byte_equal": true,
+      "sha256": "28e86d3d661dd21d3d7d140027a6c988c5213307b3f9588d0bbaad6562ab66c0"
+    },
+    {
+      "file": "terminal.json",
+      "byte_equal": true,
+      "sha256": "b3e0bad066b6a4d1a360e37ee0388a7f50104a0f097f8f452a1b1a71898fb2f7"
+    },
+    {
+      "file": "independent-validation.json",
+      "byte_equal": true,
+      "sha256": "ed959fdb176253493422ae0222ecdf8adb37f30b824438fb131f4d9792da4f56"
+    }
+  ],
+  "input_independent_reconstruction": "INPUT_VALIDATION.json",
+  "environment_metadata_intentionally_separate": true,
+  "cloud_repeat": "not_run",
+  "public_release": "not_started"
+}

@@ -1,0 +1,73 @@
+{
+  "paper": "BBQ: A Fast and Scalable Integer Priority Queue for Hardware Packet Scheduling",
+  "version": "author-hosted NSDI2024 PDF",
+  "extracted_lines_lf": 1363,
+  "extracted_sha256": "094689be384108554f5bfef0d5ba8dd1e51c38b5f957738314974aa56cb7dbf7",
+  "text_coverage": "Sequential extracted text read through EOF, with initial truncated output repaired by overlapping reads",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background and Motivation",
+    "3 BBQ Overview",
+    "4 Architecture",
+    "5 Latency-Free BBQ",
+    "6 Evaluation",
+    "7 Applications",
+    "8 Related Work",
+    "9 Discussion",
+    "10 Conclusion",
+    "References",
+    "Appendix A logical partitioning",
+    "Appendix B StOCs",
+    "Appendix C augmentation and proof",
+    "Appendix D dynamic priority ranges"
+  ],
+  "visual_coverage": "Native Chrome CUA figures1-19/tables1-4 and AppendixD reviewed; receipt sources/visual-reading.json",
+  "artifact_head": "64e92440f71286d399ea284bfd1e8db47286af56",
+  "artifact_read": [
+    "README.md",
+    "hardware/README.md",
+    "hardware/bbq/README.md",
+    "hardware/bbq/tb/README.md",
+    "LICENSE",
+    "hardware/bbq/src/heap_ops.sv",
+    "hardware/bbq/src/top.sv",
+    "hardware/bbq/generator/bbq_level_steering.py"
+  ],
+  "artifact_not_read": "RTL/generator/testbench; tree inventory only",
+  "key_source_boundaries": [
+    "Finite priority span; logical partitioning reduces per-queue span",
+    "Raw pipeline does not preserve FIFO ties under consecutive same-bucket dequeues",
+    "Tiny PIFO augmentation theorem uses k greater than p",
+    "Appendix D describes cFFS-derived two-window controller and says it is not implemented in paper artifact",
+    "FPGA/ASIC synthesis and timing are source-reported, not reproduced"
+  ],
+  "completion": "Paper text and native visual review complete; selected artifact inspection only, not full RTL audit",
+  "artifact_partial_read": {
+    "hardware/bbq/generator/bbq.py": [
+      [
+        1,
+        180
+      ],
+      [
+        1170,
+        1258
+      ]
+    ],
+    "hardware/bbq/tb/bbq/tb_bbq.sv": [
+      [
+        1,
+        170
+      ],
+      [
+        1300,
+        1480
+      ]
+    ]
+  },
+  "artifact_observations": [
+    "Generator validates log_base_bitmap_width(num_lps) integer, narrower than paper general partition discussion",
+    "FIFO test explicitly spaces deques two cycles apart",
+    "Native AppendixD states rolling controller unimplemented in paper artifact; current full artifact absence not asserted"
+  ]
+}

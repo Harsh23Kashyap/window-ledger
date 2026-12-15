@@ -1,0 +1,104 @@
+{
+  "cohorts": {
+    "exhaustive": {
+      "arms": {
+        "guarded_bitmap": {
+          "accepted": 51766,
+          "empty": 117362,
+          "far_future": 9102,
+          "full": 1330,
+          "invalid": 11664,
+          "late": 19450,
+          "removed": 51766
+        },
+        "guarded_list": {
+          "accepted": 51766,
+          "empty": 117362,
+          "far_future": 9102,
+          "full": 1330,
+          "invalid": 11664,
+          "late": 19450,
+          "removed": 51766
+        },
+        "overflow_window": {
+          "accepted": 76846,
+          "empty": 92282,
+          "full": 4802,
+          "invalid": 11664,
+          "removed": 76846
+        },
+        "reference_heap": {
+          "accepted": 76846,
+          "empty": 92282,
+          "full": 4802,
+          "invalid": 11664,
+          "removed": 76846
+        }
+      },
+      "drain_events": 157464,
+      "input_events": 104976,
+      "overflow_vs_guarded_admission_fixes": 26472,
+      "overflow_vs_guarded_admission_losses": 1392,
+      "peak_bank_items": 4,
+      "peak_live_items": 4,
+      "peak_overflow_items": 3,
+      "traces": 26244
+    },
+    "long": {
+      "arms": {
+        "guarded_bitmap": {
+          "accepted": 19471,
+          "empty": 15180,
+          "far_future": 17588,
+          "full": 4071,
+          "invalid": 245,
+          "late": 13830,
+          "removed": 19471
+        },
+        "guarded_list": {
+          "accepted": 19471,
+          "empty": 15180,
+          "far_future": 17588,
+          "full": 4071,
+          "invalid": 245,
+          "late": 13830,
+          "removed": 19471
+        },
+        "overflow_window": {
+          "accepted": 32423,
+          "empty": 2228,
+          "full": 22537,
+          "invalid": 245,
+          "removed": 32423
+        },
+        "reference_heap": {
+          "accepted": 32423,
+          "empty": 2228,
+          "full": 22537,
+          "invalid": 245,
+          "removed": 32423
+        }
+      },
+      "drain_events": 16128,
+      "input_events": 73728,
+      "overflow_vs_guarded_admission_fixes": 16929,
+      "overflow_vs_guarded_admission_losses": 3977,
+      "peak_bank_items": 31,
+      "peak_live_items": 31,
+      "peak_overflow_items": 30,
+      "traces": 576
+    }
+  },
+  "interpretation": "Overflow matches the exact heap, at explicit comparison-heap cost. Guarded bitmap matches strong guarded list; no speed claim. Net admission gains can hide capacity-induced losses; report both.",
+  "posthoc_first_differing_trace_examples": [
+    "exhaustive-4-3-0016",
+    "exhaustive-4-3-0017",
+    "exhaustive-4-3-0026",
+    "exhaustive-4-3-0027",
+    "exhaustive-4-3-0036",
+    "exhaustive-4-3-0037",
+    "exhaustive-4-3-0041",
+    "exhaustive-4-3-0042"
+  ],
+  "scope": "Complete authored trace census and deterministic diagnostics; no field traffic, CI, synthesis or hardware throughput claim"
+}

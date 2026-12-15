@@ -1,0 +1,15 @@
+{
+  "version": "rolling-window-v1",
+  "protocol_sha256": "f58144fe2fa43199105c2e1dbcdfaf3b9692da76c65349a1d8a5fa9b5f9a96ae",
+  "exhaustive_traces": 26244,
+  "long_traces": 576,
+  "total_traces": 26820,
+  "arms": [
+    "reference_heap",
+    "guarded_list",
+    "guarded_bitmap",
+    "overflow_window"
+  ],
+  "outcomes_exist": false,
+  "upstream_head": "64e92440f71286d399ea284bfd1e8db47286af56"
+}

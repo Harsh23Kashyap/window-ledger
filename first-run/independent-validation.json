@@ -1,0 +1,9 @@
+{
+  "state": "passed",
+  "traces": 26820,
+  "events": 352296,
+  "arms": 4,
+  "arm_transitions": 1409184,
+  "controller_imported": false,
+  "scope": "Every saved event checked against independent absolute-list policy; generator independent reconstruction pending"
+}

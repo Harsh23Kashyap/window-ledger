@@ -1,0 +1,59 @@
+{
+  "method": "Native Chrome PDF viewer via CUA screenshot",
+  "pdf_pages": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "figures_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "tables_read": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "notes": [
+    "Scheduler mesh with/without partitioning",
+    "Bitmap/StOC and memory structure",
+    "Speculation and operation coloring hazards",
+    "Clock, throughput, ALM, SRAM and configuration sensitivity plots",
+    "Hierarchical tenant schedule",
+    "PIFO/BMW fragmentation and BBQ masks/steering",
+    "WLb circuit transformation",
+    "Pipeline ordering example and PIFO front cache",
+    "k>p theorem and dynamic window appendix"
+  ],
+  "limits": "Qualitative visual inspection; no pixel digitization of plots. Source timing not reproduced.",
+  "viewer_zoom_restored": "100%"
+}

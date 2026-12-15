@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PROTOCOL.md": "f58144fe2fa43199105c2e1dbcdfaf3b9692da76c65349a1d8a5fa9b5f9a96ae",
+    "PROTOCOL.json": "1ed1856111d23936bb5d6f2f511c06ad3550e40a77ea5bd94696ab277970039c",
+    "generate_inputs.py": "21958b521b859a5fb9f5fed470944937c6bd138e4b315315e60e2bbad4bba018",
+    "inputs.jsonl.gz": "883d510ec7a8392f6a833a73384301d028b06edb8ca939199e6142b4506f18c4",
+    "INPUT_FREEZE.json": "f48b6ae54b9a7fbc3c93474eccd8efa4e8ce42f82f745446e3e473f029948ead",
+    "validate_inputs.py": "21f93acfaa36c9be5df4650b360b86295971b6977f9b8c9de51ba56f6442d80b",
+    "INPUT_VALIDATION.json": "827d20dd472f52841985a55a7b48fe3a1e2f30ace9df36578bc0485d3f1cbc45",
+    "controller.py": "9d1cb159d90aa352223024e2543e3e5c09d02d3d119f181641f032c5b27afa74",
+    "IMPLEMENTATION_NOTES.md": "5ba5dc998218efaa92f52150cb97354abbe5dc4d5c6e23ee95b1396546334615",
+    "run_study.py": "4cfe9c2751132a8ac781f2d9616947219f9c56efea4c9c16baee5459475dc024",
+    "independent_check.py": "a8f4bb7e0f4d09b24b3c0841488d257a0165185a5332a3e8b360f24b261c49d9",
+    "first-run/transitions.jsonl.gz": "3f01a907789ca0e677d7f6d27a6f55156872303bca80b9403d5013af8c5d04c1",
+    "first-run/summary.json": "28e86d3d661dd21d3d7d140027a6c988c5213307b3f9588d0bbaad6562ab66c0",
+    "first-run/terminal.json": "b3e0bad066b6a4d1a360e37ee0388a7f50104a0f097f8f452a1b1a71898fb2f7",
+    "first-run/independent-validation.json": "ed959fdb176253493422ae0222ecdf8adb37f30b824438fb131f4d9792da4f56"
+  },
+  "boundary": "Preserve original protocol, inputs, implementation, first outputs; later analysis is separately versioned"
+}

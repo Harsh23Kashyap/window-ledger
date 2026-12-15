@@ -1,0 +1,9 @@
+{
+  "head": "64e92440f71286d399ea284bfd1e8db47286af56",
+  "tree_truncated": false,
+  "files": 107,
+  "read_files": [
+    "README.md"
+  ],
+  "boundary": "Tree inventory and README only; RTL not yet read; no simulation or synthesis run."
+}

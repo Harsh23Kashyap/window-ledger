@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "guarded_bitmap": {
+      "accepted": 71237,
+      "empty": 132542,
+      "far_future": 26690,
+      "full": 5401,
+      "invalid": 11909,
+      "late": 33280,
+      "removed": 71237
+    },
+    "guarded_list": {
+      "accepted": 71237,
+      "empty": 132542,
+      "far_future": 26690,
+      "full": 5401,
+      "invalid": 11909,
+      "late": 33280,
+      "removed": 71237
+    },
+    "overflow_window": {
+      "accepted": 109269,
+      "empty": 94510,
+      "full": 27339,
+      "invalid": 11909,
+      "removed": 109269
+    },
+    "reference_heap": {
+      "accepted": 109269,
+      "empty": 94510,
+      "full": 27339,
+      "invalid": 11909,
+      "removed": 109269
+    }
+  },
+  "scope": "Authored serial functional traces; hardware performance not measured",
+  "traces": 26820,
+  "transitions_sha256": "3f01a907789ca0e677d7f6d27a6f55156872303bca80b9403d5013af8c5d04c1"
+}

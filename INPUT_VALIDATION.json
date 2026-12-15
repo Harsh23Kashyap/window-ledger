@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "cohorts": {
+    "exhaustive": 26244,
+    "long": 576
+  },
+  "unique_traces": 26820,
+  "independent_reconstruction": true,
+  "generator_imported": false,
+  "sha256": "883d510ec7a8392f6a833a73384301d028b06edb8ca939199e6142b4506f18c4"
+}

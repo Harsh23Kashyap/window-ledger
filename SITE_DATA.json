@@ -1,0 +1,11 @@
+{
+  "traces": 26820,
+  "shards": 278,
+  "index_sha256": "da5e3f13e7febc8025a0e7993b7b7b95c0efb53f8b3215cc82eebc2fb88b98ee",
+  "default": {
+    "id": "long-4-7-1-monotone-0",
+    "step": 28,
+    "selection": "Posthoc first long trace with a guarded-only admission; explanatory, not representative"
+  },
+  "index_gzip_sha256": "d4e6bb7c367f3ba070e37c19ada96c1f3336e348b5a90c73a88611a06df63831"
+}
